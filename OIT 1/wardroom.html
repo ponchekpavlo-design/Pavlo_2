@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/wardroom.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+    <title>Опитувальник</title>
+</head>
+<body>
+
+    <div class="back-btn">
+         <a href="index.html">← Повернутися назад</a>
+    </div>
+
+    <form action="handler.php">
+        <p><h1>Виберіть вид краусана</h1></p>
+        <p>
+            <input type="checkbox" id="q1">
+            <label for="q1">Солодкий</label><br>
+            <input type="checkbox" id="q2">
+            <label for="q2">Солений</label><br>
+        </p>
+
+         <p><h2>З чим смакує краусан?</h2></p>
+        <p>
+            <input type="checkbox" id="q8">
+            <label for="q8">Кава</label><br>
+            <input type="checkbox" id="q9">
+            <label for="q9">Чай</label><br>
+            <input type="checkbox" id="q10">
+            <label for="q10">Газовані напої</label><br>
+            <input type="checkbox" id="q11">
+            <label for="q11">Без нічого</label>
+        </p>
+
+        <div>
+            <input type="submit" value="Відправити">
+            <input type="reset" value="Очистити">
+        </div>
+
+        
+    </form>
+</body>
+</html>
